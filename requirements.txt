@@ -1,0 +1,13 @@
+# Core deep learning stack
+torch
+torchvision
+
+# Data handling and metrics
+pandas
+scikit-learn
+
+# Visualization (confusion matrices, per-skin-tone bar charts, ROC curves)
+matplotlib
+
+# Image loading for the PyTorch Dataset
+pillow
